@@ -55,6 +55,10 @@
     * Livingwood - Not started
     * Livingstone - Not started
     * Gaia spirit ingot - Not started
+* [ProjectE](https://www.curseforge.com/minecraft/mc-mods/projecte)
+  * [Source Code](https://github.com/sinkillerj/ProjectE/tree/mc1.18.x)
+  * **Integrations**
+    * add emc for cobalt
 * [Epic Fight](https://www.curseforge.com/minecraft/mc-mods/epic-fight-mod)
   * [Source Code](https://github.com/Yesssssman/epicfightmod)
   * **Integrations**

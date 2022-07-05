@@ -53,7 +53,7 @@
     * Elementium - Not started
       * **Suggestion:** stats better than steel, the Pixie effect, and Mana 2
     * Livingwood - Not started
-    * Livingstone - Not started
+    * Livingrock - Not started
     * Gaia spirit ingot - Not started
 * [ProjectE](https://www.curseforge.com/minecraft/mc-mods/projecte)
   * [Source Code](https://github.com/sinkillerj/ProjectE/tree/mc1.18.x)

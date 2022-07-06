@@ -52,9 +52,9 @@
       * **Suggestion:** stats similar to Netherite, Mana 3 and weapons would launch an energy blast
     * Elementium - Not started
       * **Suggestion:** stats better than steel, the Pixie effect, and Mana 2
-    * Livingwood - Not started
-    * Livingrock - Not started
-    * Gaia spirit ingot - Not started
+    * Livingwood - Completed as of version 2.0.1.0
+    * Livingrock - Completed as of version 2.0.1.0
+    * Gaia spirit ingot - Won't implement
 * [ProjectE](https://www.curseforge.com/minecraft/mc-mods/projecte)
   * [Source Code](https://github.com/sinkillerj/ProjectE/tree/mc1.18.x)
   * **Integrations**

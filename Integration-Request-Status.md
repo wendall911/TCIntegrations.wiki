@@ -47,10 +47,11 @@
     * Void worm eye - Not started
 * [Botania](https://www.curseforge.com/minecraft/mc-mods/botania)
   * [Source Code](https://github.com/VazkiiMods/Botania)
+  * [Integration Issue Details](https://github.com/wendall911/TCIntegrations/issues/9)
   * **Integrations**
-    * Terrasteel - Not started
+    * Terrasteel - Completed as of version 2.0.3.0
       * **Suggestion:** stats similar to Netherite, Mana 3 and weapons would launch an energy blast
-    * Elementium - Not started
+    * Elementium - Completed as of version 2.0.3.0
       * **Suggestion:** stats better than steel, the Pixie effect, and Mana 2
     * Livingwood - Completed as of version 2.0.1.0
     * Livingrock - Completed as of version 2.0.1.0

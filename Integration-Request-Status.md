@@ -12,13 +12,9 @@
     * Utherium crystals - Not started
     * Forgotten ingots - Not started
     * Twistytwig - Not started
-* [Create](https://www.curseforge.com/minecraft/mc-mods/create)
+* [Create](https://www.curseforge.com/minecraft/mc-mods/create) - Complete
   * [Source Code](https://github.com/Creators-of-Create/Create)
-  * **Integrations**
-    * Zinc - Not started
-    * Brass - Not started
-    * Andesite alloy - Not started
-    * Rose quartz - Not started
+  * [Integration Issue Details](https://github.com/wendall911/TCIntegrations/issues/4)
 * [Industrial Reborn](https://www.curseforge.com/minecraft/mc-mods/industrial-reborn)
   * [Source Code](https://github.com/Maciej916/Industrial-Reborn)
   * **Integrations**
@@ -45,17 +41,9 @@
     * Cave centipede leg - Not started
     * Void worm mandible - Not started
     * Void worm eye - Not started
-* [Botania](https://www.curseforge.com/minecraft/mc-mods/botania)
+* [Botania](https://www.curseforge.com/minecraft/mc-mods/botania) - Complete
   * [Source Code](https://github.com/VazkiiMods/Botania)
   * [Integration Issue Details](https://github.com/wendall911/TCIntegrations/issues/9)
-  * **Integrations**
-    * Terrasteel - Completed as of version 2.0.3.0
-      * **Suggestion:** stats similar to Netherite, Mana 3 and weapons would launch an energy blast
-    * Elementium - Completed as of version 2.0.3.0
-      * **Suggestion:** stats better than steel, the Pixie effect, and Mana 2
-    * Livingwood - Completed as of version 2.0.1.0
-    * Livingrock - Completed as of version 2.0.1.0
-    * Gaia spirit ingot - Won't implement
 * [ProjectE](https://www.curseforge.com/minecraft/mc-mods/projecte)
   * [Source Code](https://github.com/sinkillerj/ProjectE/tree/mc1.18.x)
   * **Integrations**

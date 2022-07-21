@@ -28,10 +28,9 @@
     * Archwood planks/logs - Not started
   * **Suggestions**
     * Effects could be modifiers from the mods like increased damage or mana regen or max mana or some mods have done something like this in the past but increasing all spell magnitude
-* [Aquaculture 2](https://www.curseforge.com/minecraft/mc-mods/aquaculture)
+* [Aquaculture 2](https://www.curseforge.com/minecraft/mc-mods/aquaculture) - Complete
   * [Source Code](https://github.com/TeamMetallurgy/Aquaculture)
-  * **Integrations**
-    * Neptunium - Not started
+  * [Integration Issue Details](https://github.com/wendall911/TCIntegrations/issues/7)
 * [Alex's Mobs](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs)
   * [Source Code](https://github.com/Alex-the-666/AlexsMobs)
   * **Integrations**

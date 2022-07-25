@@ -20,14 +20,9 @@
   * **Integrations**
     * Iridium - Not started
     * Mixed metal alloy - Not started
-* [Ars Nouveau](https://www.curseforge.com/minecraft/mc-mods/ars-nouveau)
+* [Ars Nouveau](https://www.curseforge.com/minecraft/mc-mods/ars-nouveau) - Complete
   * [Source Code](https://github.com/baileyholl/Ars-Nouveau)
-  * **Integrations**
-    * Magebloom fiber - Not started
-    * Source gem - Not started
-    * Archwood planks/logs - Not started
-  * **Suggestions**
-    * Effects could be modifiers from the mods like increased damage or mana regen or max mana or some mods have done something like this in the past but increasing all spell magnitude
+  * [Integration Issue Details](https://github.com/wendall911/TCIntegrations/issues/6)
 * [Aquaculture 2](https://www.curseforge.com/minecraft/mc-mods/aquaculture) - Complete
   * [Source Code](https://github.com/TeamMetallurgy/Aquaculture)
   * [Integration Issue Details](https://github.com/wendall911/TCIntegrations/issues/7)

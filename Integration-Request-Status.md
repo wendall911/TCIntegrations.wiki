@@ -26,15 +26,9 @@
 * [Aquaculture 2](https://www.curseforge.com/minecraft/mc-mods/aquaculture) - Complete
   * [Source Code](https://github.com/TeamMetallurgy/Aquaculture)
   * [Integration Issue Details](https://github.com/wendall911/TCIntegrations/issues/7)
-* [Alex's Mobs](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs)
+* [Alex's Mobs](https://www.curseforge.com/minecraft/mc-mods/alexs-mobs) - Complete
   * [Source Code](https://github.com/Alex-the-666/AlexsMobs)
-  * **Integrations**
-    * Straddlite - Not started
-    * Bone serpent tooth - Not started
-    * Crocodile scute - Not started
-    * Cave centipede leg - Not started
-    * Void worm mandible - Not started
-    * Void worm eye - Not started
+  * [Integration Issue Details](https://github.com/wendall911/TCIntegrations/issues/8)
 * [Botania](https://www.curseforge.com/minecraft/mc-mods/botania) - Complete
   * [Source Code](https://github.com/VazkiiMods/Botania)
   * [Integration Issue Details](https://github.com/wendall911/TCIntegrations/issues/9)

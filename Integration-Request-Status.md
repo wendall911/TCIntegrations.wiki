@@ -44,3 +44,4 @@
   * Uranium - Not started
 * [Malum](https://www.curseforge.com/minecraft/mc-mods/malum)
   * [Source Code](https://github.com/SammySemicolon/Malum-Mod)
+  * [Integration Issue Details](https://github.com/wendall911/TCIntegrations/issues/20)

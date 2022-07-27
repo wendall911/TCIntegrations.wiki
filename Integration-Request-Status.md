@@ -42,3 +42,5 @@
     * **Suggestion:** While you can make the weapons function as Epic Fight weapons in the config, the majority of attributes and modifiers don't work. (E.G. the knockback modifier doesn't increase impact and Fire Aspect doesn't work)
 * Materials Integration
   * Uranium - Not started
+* [Malum](https://www.curseforge.com/minecraft/mc-mods/malum)
+  * [Source Code](https://github.com/SammySemicolon/Malum-Mod)

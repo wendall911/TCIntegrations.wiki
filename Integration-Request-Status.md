@@ -4,14 +4,9 @@
     * Desh - Not started
     * Calorite - Not started
     * Ostrum - Not started
-* [The Undergarden](https://www.curseforge.com/minecraft/mc-mods/the-undergarden)
+* [The Undergarden](https://www.curseforge.com/minecraft/mc-mods/the-undergarden) - Complete
   * [Source Code](https://github.com/quek04/The-Undergarden)
-  * **Integrations**
-    * Cloggrum - Not started
-    * Froststeel - Not started
-    * Utherium crystals - Not started
-    * Forgotten ingots - Not started
-    * Twistytwig - Not started
+  * [Integration Issue Details](https://github.com/wendall911/TCIntegrations/issues/3)
 * [Create](https://www.curseforge.com/minecraft/mc-mods/create) - Complete
   * [Source Code](https://github.com/Creators-of-Create/Create)
   * [Integration Issue Details](https://github.com/wendall911/TCIntegrations/issues/4)

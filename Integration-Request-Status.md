@@ -27,10 +27,9 @@
 * [Botania](https://www.curseforge.com/minecraft/mc-mods/botania) - Complete
   * [Source Code](https://github.com/VazkiiMods/Botania)
   * [Integration Issue Details](https://github.com/wendall911/TCIntegrations/issues/9)
-* [ProjectE](https://www.curseforge.com/minecraft/mc-mods/projecte)
+* [ProjectE](https://www.curseforge.com/minecraft/mc-mods/projecte) - Complete
   * [Source Code](https://github.com/sinkillerj/ProjectE/tree/mc1.18.x)
-  * **Integrations**
-    * add emc for cobalt
+  * [Integration Issue Details](https://github.com/wendall911/TCIntegrations/issues/10)
 * [Epic Fight](https://www.curseforge.com/minecraft/mc-mods/epic-fight-mod)
   * [Source Code](https://github.com/Yesssssman/epicfightmod)
   * **Integrations**

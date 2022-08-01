@@ -1,9 +1,6 @@
-* [Beyond Earth](https://www.curseforge.com/minecraft/mc-mods/beyond-earth)
+* [Beyond Earth](https://www.curseforge.com/minecraft/mc-mods/beyond-earth) - Complete
   * [Source Code](https://github.com/MrScautHD/Beyond-Earth)
-  * **Integrations**
-    * Desh - Not started
-    * Calorite - Not started
-    * Ostrum - Not started
+  * [Integration Issue Details](https://github.com/wendall911/TCIntegrations/issues/2)
 * [The Undergarden](https://www.curseforge.com/minecraft/mc-mods/the-undergarden) - Complete
   * [Source Code](https://github.com/quek04/The-Undergarden)
   * [Integration Issue Details](https://github.com/wendall911/TCIntegrations/issues/3)

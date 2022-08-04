@@ -7,11 +7,9 @@
 * [Create](https://www.curseforge.com/minecraft/mc-mods/create) - Complete
   * [Source Code](https://github.com/Creators-of-Create/Create)
   * [Integration Issue Details](https://github.com/wendall911/TCIntegrations/issues/4)
-* [Industrial Reborn](https://www.curseforge.com/minecraft/mc-mods/industrial-reborn)
+* [Industrial Reborn](https://www.curseforge.com/minecraft/mc-mods/industrial-reborn) - Mod outdate, needs update to 1.18.2
   * [Source Code](https://github.com/Maciej916/Industrial-Reborn)
-  * **Integrations**
-    * Iridium - Not started
-    * Mixed metal alloy - Not started
+  * [Integration Issue Details](https://github.com/wendall911/TCIntegrations/issues/5)
 * [Ars Nouveau](https://www.curseforge.com/minecraft/mc-mods/ars-nouveau) - Complete
   * [Source Code](https://github.com/baileyholl/Ars-Nouveau)
   * [Integration Issue Details](https://github.com/wendall911/TCIntegrations/issues/6)
